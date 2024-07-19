@@ -11,6 +11,7 @@
 #
 
 from __future__ import with_statement
+import utils.session
 from google.appengine.api import files, images
 from google.appengine.ext import blobstore, deferred
 from google.appengine.ext.webapp import blobstore_handlers
